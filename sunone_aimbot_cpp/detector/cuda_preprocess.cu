@@ -1,4 +1,3 @@
-#ifdef USE_CUDA
 #include <cuda_runtime.h>
 #include <opencv2/core/cuda.hpp>
 #include <opencv2/core/cuda_types.hpp>
@@ -39,4 +38,3 @@ void launch_hwc_to_chw_norm(
         srcPtr, stepFloats, dstChw, width, height
         );
 }
-#endif
